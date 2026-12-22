@@ -1,0 +1,13 @@
+.modal-backdrop { position: fixed; inset: 0; background: #16243b88; display: grid; place-items: center; padding: 16px; z-index: 10; }
+.modal { width: min(100%, 530px); background: white; border-radius: 16px; padding: 23px; box-shadow: 0 18px 60px #15223d42; max-height: 90vh; overflow-y: auto; }
+.modal.compact { width: min(100%, 420px); }
+.modal-heading, .modal-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.modal-heading { margin-bottom: 20px; }
+.modal-actions { justify-content: flex-end; margin-top: 23px; }
+.modal p { color: #65768c; margin-top: 10px; font-size: 14px; line-height: 1.5; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.form-field { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: #41516a; }
+.form-field small { font-weight: 400; color: #738198; }
+.form-field input, .form-field select { border: 1px solid #d7dfeb; border-radius: 8px; background: white; color: #26364e; padding: 9px 10px; min-width: 0; width: 100%; }
+.modal .form-error { color: #a63240; }
+@media (max-width: 480px) { .form-grid { grid-template-columns: 1fr; } }
