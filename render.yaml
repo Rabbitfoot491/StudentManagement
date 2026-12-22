@@ -2,6 +2,7 @@ services:
   - type: web
     name: student-hub
     runtime: node
+    plan: free
     buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
@@ -10,3 +11,5 @@ services:
         sync: false
       - key: NODE_VERSION
         value: 22
+      - key: SEED_DEMO_DATA
+        value: "true"
