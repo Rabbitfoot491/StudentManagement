@@ -5,7 +5,7 @@ A MERN academic management workspace for college projects. Manage student profil
 ## Links
 
 - GitHub repository: https://github.com/Rabbitfoot491/StudentManagement
-- Live deployment: pending deployment
+- Live deployment: https://studentmanagement-xpd9.onrender.com
 
 ## Features
 
@@ -58,7 +58,7 @@ Set `MONGODB_TEST_URI` to a dedicated test database to include the linked-record
 
 The included `render.yaml` defines a free Node web service. Connect the repository to Render and provide a MongoDB connection string as `MONGODB_URI`. The blueprint enables `SEED_DEMO_DATA` to populate fictional examples on startup. Set it to `false` to stop restoring missing sample records on restart.
 
-After deployment, replace the pending link above with the service URL.
+The live service is hosted on Render. Its free instance may take a moment to wake after inactivity.
 
 ## API
 
@@ -83,3 +83,4 @@ This demonstration uses fictional records and has no user accounts or access con
 - `client/` contains the React interface.
 - `server/src/` contains the API, data models and sample data.
 - `server/test/` contains automated tests.
+
