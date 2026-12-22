@@ -52,9 +52,13 @@ Open http://localhost:5000. The server serves the built client and API together.
 npm test
 ```
 
+Set `MONGODB_TEST_URI` to a dedicated test database to include the linked-record integration test.
+
 ## Deployment
 
-The included `render.yaml` defines a Node web service. Connect the repository to Render, provide a MongoDB connection string as `MONGODB_URI`, and deploy. Update the live deployment link above with the service URL after deployment. Sample records can be loaded using the seed script against the intended database.
+The included `render.yaml` defines a free Node web service. Connect the repository to Render and provide a MongoDB connection string as `MONGODB_URI`. The blueprint enables `SEED_DEMO_DATA` to populate fictional examples on startup. Set it to `false` to stop restoring missing sample records on restart.
+
+After deployment, replace the pending link above with the service URL.
 
 ## API
 
@@ -67,7 +71,12 @@ The included `render.yaml` defines a Node web service. Connect the repository to
 | `/api/summary` | GET |
 | `/api/health` | GET |
 
-The application is intended for demonstration with fictional records. It does not include user accounts or access controls. Avoid entering real student information.
+This demonstration uses fictional records and has no user accounts or access controls. Avoid entering real student information.
+
+## Project guide
+
+- [Architecture and data relationships](docs/architecture.md)
+- [College evaluation walkthrough](docs/evaluation.md)
 
 ## Structure
 
