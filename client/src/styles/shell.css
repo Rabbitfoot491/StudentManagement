@@ -1,0 +1,32 @@
+.app-shell { min-height: 100vh; display: flex; }
+.sidebar { width: 246px; flex: 0 0 246px; background: #17243b; color: #c6d0e2; padding: 27px 17px 20px; display: flex; flex-direction: column; min-height: 100vh; position: sticky; top: 0; height: 100vh; }
+.brand { display: flex; align-items: center; gap: 11px; padding: 0 6px 33px; color: white; }
+.brand-mark { width: 43px; height: 43px; display: grid; place-items: center; background: #5476ee; border-radius: 13px; box-shadow: 0 5px 15px #0d172a55; }
+.brand strong { font-size: 21px; letter-spacing: -.055em; display: block; }
+.brand small { display: block; font-size: 11px; color: #a4b2c9; margin-top: 2px; }
+.nav-caption, .eyebrow { font-size: 10px; letter-spacing: .15em; font-weight: 750; }
+.nav-caption { color: #8799b4; margin: 12px 11px; }
+.sidebar nav { display: grid; gap: 5px; }
+.nav-link { display: flex; gap: 13px; align-items: center; border-radius: 9px; padding: 12px; font-size: 14px; font-weight: 550; }
+.nav-link:hover { background: #253651; color: white; }
+.nav-link.active { background: #314c91; color: #fff; box-shadow: inset 3px 0 #8ea8ff; }
+.sidebar-footer { margin-top: auto; border-top: 1px solid #34435a; padding: 20px 8px 0; font-size: 11px; display: flex; align-items: center; gap: 9px; }
+.footer-dot, .workspace-label i { width: 8px; height: 8px; background: #62caa0; border-radius: 50%; }
+.main { min-width: 0; flex: 1; }
+.topbar { height: 69px; background: white; border-bottom: 1px solid #e0e6ef; display: flex; justify-content: space-between; align-items: center; padding: 0 38px; font-size: 13px; color: #738198; }
+.topbar strong { color: #28384f; }
+.crumb-separator { padding: 0 11px; color: #a9b4c4; }
+.workspace-label { display: flex; align-items: center; gap: 8px; border: 1px solid #e1e6ee; border-radius: 20px; padding: 7px 12px; color: #52637a; }
+.content { max-width: 1440px; padding: 34px 38px 54px; margin: 0 auto; }
+@media (max-width: 850px) {
+  .app-shell { display: block; }
+  .sidebar { position: static; width: 100%; height: auto; min-height: 0; padding: 15px 18px 9px; }
+  .brand { padding: 0 0 13px; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 10px; }
+  .nav-caption, .sidebar-footer { display: none; }
+  .sidebar nav { display: flex; overflow-x: auto; }
+  .nav-link { white-space: nowrap; padding: 9px 11px; gap: 7px; }
+  .topbar { height: 50px; padding: 0 20px; }
+  .content { padding: 22px 18px 40px; }
+}
+@media (max-width: 480px) { .workspace-label { display: none; } .nav-link svg { width: 16px; } }
